@@ -1,0 +1,11 @@
+schema = 1
+[disk]
+min_free_mib = 32
+warn_free_mib = 128
+[environment]
+required = ["RELEASE_VERSION"]
+optional = ["CI"]
+[[artifact]]
+path = "examples/demo-artifact.txt"
+min_bytes = 5
+max_bytes = 1024
