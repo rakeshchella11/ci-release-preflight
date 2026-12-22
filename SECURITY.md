@@ -1,0 +1,2 @@
+# Security
+Version 0.1.x is the initial supported line. For vulnerabilities, use GitHub's private vulnerability reporting if enabled on the published repository. Do not disclose working exploit details, secrets, or private CI data in a public issue. The tool reads a trusted workspace, checks file sizes and digests and environment variable presence; it does not enforce filesystem isolation or defend against hostile concurrent changes. Do not install from untrusted clones or load untrusted build policies. It never needs an API key or deploy credential.

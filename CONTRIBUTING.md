@@ -1,0 +1,2 @@
+# Contributing
+Open an issue describing a reproducible problem or propose a focused improvement. Include OS, Python version, synthetic policy and expected/actual output; redact sensitive names and never include secret values. Before opening a pull request, run `python -m unittest discover -s tests -v` after installing the project. Add a regression test for bug fixes. Keep runtime dependencies zero unless a documented need justifies changing that policy. Use descriptive commits. Maintainers should review tests, compatibility and security before merging.

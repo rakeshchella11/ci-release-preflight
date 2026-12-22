@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ci-release-preflight"
+version = "0.1.0"
+description = "Offline, read-only CI release preflight checks"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = []
+classifiers = ["Programming Language :: Python :: 3", "Operating System :: OS Independent"]
+
+[project.scripts]
+release-preflight = "release_preflight.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
